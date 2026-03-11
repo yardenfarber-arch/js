@@ -1,0 +1,62 @@
+﻿#MyId.red p { color: red; }
+#MyId.blue p { color: blue; }
+#MyId.green p { color: green; }
+#task2.light-theme {
+    background-color: white;
+    color: black;
+}
+
+#task2.dark-theme {
+    background-color: black;
+    color: white;
+}
+.hidden {
+    display: none;
+}
+ body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      text-align: center;
+      padding: 50px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    .tabs {
+      display: inline-flex;
+      gap: 10px;
+    }
+
+    .tab-btn {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      background-color: #ddd;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      font-size: 16px;
+       font-weight: bold;
+    }
+
+    .tab-btn:hover {
+      background-color: #bbb;
+    }
+
+    
+
+    #display {
+      margin-top: 30px;
+      padding: 20px;
+      background-color: white;
+      border: 2px solid #3498db;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      min-height: 60px;
+      max-width: 500px;
+      margin-inline: auto;
+    }
+    .red{
+  color:red;
+}
